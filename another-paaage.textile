@@ -15,6 +15,11 @@ bq. wat is this
 * dude
   - where's my car
 
+<pre>
+-----------------------------
+new issues - bugs
+-----------------------------
+</pre>
 
 * hey it's more
     text
