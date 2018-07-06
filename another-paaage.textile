@@ -2,18 +2,25 @@ this is another page
 
 with lists!
 
+bq. wat is this
+
+
+***
+
+
 * hi
 
 * there
 
 * dude
-where's my car
+  - where's my car
+
 
 * hey it's more
     text
 
-`
+<pre><code>
   code?
    does it do teh spaces
   someone tell me
-`
+</code></pre>
